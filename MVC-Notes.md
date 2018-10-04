@@ -15,5 +15,73 @@
 * Data binding solves data binding problems caused by pojo classes
 
 
-### View Resolution
+### View 
+* Good Resolution for diff env
 * Render data in pdf excel and JSON
+
+
+### Project Structure
+* Appinitialier is under src/main/java
+* Initial entry point for app
+* First build IOC container -> root Container
+* Second create a application context
+* Add webapp directory using File/Project Structure Menu
+
+
+=======================================================================
+## 0.Web XML
+* Old format to config spring
+* 
+
+
+## 1.Annotation
+* Replaced from XML to hyrid Annotation
+* Easy to read
+* ComponentScan is deeply related with 
+
+### EnableWebMvc Annotation
+
+### ComponentScan Annotation
+
+
+## 2. Java Based Configuration
+* Model based architecture 
+* Enforces type safety
+
+
+## 3.SpringBoot Configuration
+* Faster approach development
+* Convention over Configuration
+* Manages dependecy versioning
+* Embeded Servlet Containers.
+
+
+## 3.Spring Java Classes
+
+### DispatcherServlet Class
+* Uygulamanın endpointlerinin yönlendirilmesini sağlar
+* web.xml dosyası içerisinden yönetilir.
+* DispatcherServlet bizi webapplication context (controller view vs)'lere bağlıyor.
+* https://docs.spring.io/spring/docs/3.0.0.M4/reference/html/ch15s02.html
+
+### AnnotationConfigWebApplicationContext
+* AppConfig.class ya da xml dosyası ile spring config'in okunduğu ve başladığı yer.
+
+
+# Spring Terms
+### Model
+### View
+### Controller
+### Context
+### Annotation
+### Bean
+### Dispatcher
+### Servlet
+### IOC (Inversion at Control)
+### 
+### 
+### 
+### 
+### 
+### 
+### 
