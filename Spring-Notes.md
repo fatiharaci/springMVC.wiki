@@ -28,10 +28,14 @@
 * Add webapp directory using File/Project Structure Menu
 
 
+### Maven 
+* Solves dependency problem
+
+
 =======================================================================
 ## 0.Web XML
 * Old format to config spring
-* 
+* Still in use
 
 
 ## 1.Annotation
@@ -78,7 +82,9 @@
 ### Dispatcher
 ### Servlet
 ### IOC (Inversion at Control)
-### 
+* Serves Dependency Injection
+### Dependecy
+* We need to add dependency using pom.xml
 ### 
 ### 
 ### 
